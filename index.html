@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNN INTERNATIONAL</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #101827;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -10px;
+    background: url("background.jpg") center/cover no-repeat;
+    filter: blur(5px);
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(16, 24, 39, 0.45);
+    z-index: -1;
+}
+
+.profile {
+    width: 90%;
+    max-width: 380px;
+    padding: 30px 20px;
+    text-align: center;
+    background: rgba(30, 41, 59, 0.85);
+    border-radius: 18px;
+    color: white;
+}
+
+h1 {
+    font-size: 27px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.tagline {
+    color: #cbd5e1;
+    font-weight: bold;
+}
+
+a {
+    display: block;
+    margin-top: 22px;
+    padding: 14px;
+    background: #1877f2;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+    <h1>CNN INTERNATIONAL</h1>
+
+    <p>Welcome to my personal page.</p>
+
+    <p class="tagline">VIDEO UPDATES</p>
+
+    <a href="https://www.facebook.com/profile.php?id=61590886107114" target="_blank">
+        OPEN FACEBOOK
+    </a>
+</div>
+
+</body>
+</html>
